@@ -4,12 +4,15 @@
 Line management authorizes a product manager to assemble a team and create a prototype for submission. ([See the email granting authorization and accountability](https://github.com/deleidos/prototype-20150626/blob/master/docs/archive/authorization.txt))
 
 **Team Notified**  
-At COB, the product manager notified members of the team to finish tasks for the day and clear their schedule for tomorrow.
+In the afternoon, the product manager notified members of the team to finish tasks and clear their schedule (as much as possible) for meeting on Friday to kickoff the prototype.
 
 ### Friday, June 19th
 
 **Assembly of Multidisciplinary and Collaborative Team**  
-
+A subset of the Leidos DigitalEdge Team, consisting of a product manager, technical architect, agile coach, interaction designer, front-end web developer, back-end developer and devops engineer, were assembled on Friday afternoon.  
+  
+The team discussed the prototype and populated tasks into VersionOne.
+![](https://raw.githubusercontent.com/deleidos/prototype-20150626/master/docs/archive/versionone-tasks-screencapture-20150619.jpg)
 
 ### Monday, June 22nd
 
