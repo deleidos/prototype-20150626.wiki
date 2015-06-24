@@ -9,9 +9,12 @@ In the afternoon, the product manager notified members of the team to finish tas
 ### Friday, June 19th
 
 **Assembly of Multidisciplinary and Collaborative Team**  
-A subset of the Leidos DigitalEdge Team, consisting of a product manager, technical architect, agile coach, interaction designer, front-end web developer, back-end developer and devops engineer, were assembled on Friday afternoon.  
+A subset of the Leidos DigitalEdge Team, consisting of a product manager, technical architect, agile coach, interaction designer, front-end web developer, back-end developer and devops engineer, were assembled on Friday afternoon. 
+
+The technical architect presented options for the prototype given the data available on openFDA and the known timeline for delivery of the prototype. A preliminary architecture was created.
+![](https://raw.githubusercontent.com/deleidos/prototype-20150626/master/docs/archive/whiteboard-drawing_20150619.JPG) 
   
-The team discussed the prototype and populated tasks into VersionOne.
+Given this architecture, the team discussed the prototype and populated tasks into VersionOne.
 ![](https://raw.githubusercontent.com/deleidos/prototype-20150626/master/docs/archive/versionone-tasks-screencapture-20150619.jpg)
 
 ### Monday, June 22nd
