@@ -1,4 +1,3 @@
-# Building the code
 ## Prerequisites
 It is assumed that the OS used to build the software does not require a proxy in order access to the internet for things like yum installs, maven dependency
 resolution, etc....  If you are behind a proxy, please refer to the technology specific documentation for the prerequisites below 
