@@ -1,4 +1,5 @@
 ## Continuous Integration
+[![Build Status](http://ec2-52-4-234-87.compute-1.amazonaws.com:8080/buildStatus/icon?job=prototype-20150626_master)](http://ec2-52-4-234-87.compute-1.amazonaws.com:8080/job/prototype-20150626_master/)
 Jenkins is an awesome piece of software that we have utilized for the continuous integration environment.  Jenkins jobs
 are configured to both build and test the software frequently, and also orchestrate the deployment of the Docker containers supporting 
 the prototype to the provisioned EC2 instances. Status of the compilation/testing/packaging of the software can 
