@@ -21,6 +21,9 @@ Given this architecture and proposed GUI, the team discussed the prototype and p
 ![](https://raw.githubusercontent.com/deleidos/prototype-20150626/master/docs/archive/versionone-tasks-screencapture-20150619.jpg)
 
 ### Monday, June 22nd
+  
+**Ground Work**  
+The day was mostly spent performing groundwork for the prototype. The Team met mid-day to review progress and update the plan for the next 24 hours. (This was in addition to other non-prototype projects the team was juggling)  
 
 ### Tuesday, June 23rd
 
