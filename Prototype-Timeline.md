@@ -14,7 +14,10 @@ A subset of the Leidos DigitalEdge Team, consisting of a product manager, techni
 The technical architect presented options for the prototype given the data available on openFDA and the known timeline for delivery of the prototype. A preliminary architecture was created.
 ![](https://raw.githubusercontent.com/deleidos/prototype-20150626/master/docs/archive/whiteboard-drawing_20150619.JPG) 
   
-Given this architecture, the team discussed the prototype and populated tasks into VersionOne.
+The interaction designer proposed the following GUI mockup:
+![](https://raw.githubusercontent.com/deleidos/prototype-20150626/master/docs/archive/prototype-gui-mockup1.png)
+
+Given this architecture and proposed GUI, the team discussed the prototype and populated tasks into VersionOne.
 ![](https://raw.githubusercontent.com/deleidos/prototype-20150626/master/docs/archive/versionone-tasks-screencapture-20150619.jpg)
 
 ### Monday, June 22nd
