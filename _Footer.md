@@ -1,1 +1,1 @@
-&copy; Leidos 2015
+&copy; Leidos 2015. This work by <a href="https://github.com/deleidos">DigitalEdge Team of Leidos</a> is licensed under an <a rel="license" href="https://github.com/deleidos/prototype-20150626/blob/master/LICENSE">Apache 2.0 License</a>.
