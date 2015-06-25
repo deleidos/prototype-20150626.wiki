@@ -49,4 +49,4 @@ Applicable open source licenses include, but not limited to, [Apache 2.0](http:/
 ), OFL 1.1, [OGC License](http://www.geoapi.org/license.html
 ), [Oracle Technology Network Development and Distribution](http://www.oracle.com/technetwork/licenses/distribution-license-152002.html
 ), [PostgreSQL License](http://opensource.org/licenses/postgresql
-) and Public Domain. Plus, additional license for CentOS components, such as GPL v2 and GPV v3.
+) and Public Domain. Plus, additional licenses for CentOS components, such as GPL v2 and GPV v3.
