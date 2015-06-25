@@ -1,4 +1,5 @@
 ### Day #0: Wednesday, June 18th
+RFQ is issued.
 
 ### Day #1: Thursday, June 18th
 
