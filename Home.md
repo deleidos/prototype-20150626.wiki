@@ -2,12 +2,12 @@ Welcome to the prototype-20150626 wiki!
 
 ## Build and Install
 
-### Prerequisites
+**Prerequisites**  
 It is assumed that the OS used to build the software does not require a proxy in order access to the internet for things like yum installs, maven dependency
 resolution, etc....  If you are behind a proxy, please refer to the technology specific documentation for the prerequisites below 
 on how to configure their installation and use to work behind a proxy.
 
-### If building the code on a Windows 7 or better OS
+**If building the code on a Windows 7 or better OS**  
 * Sun JDK 1.7.x
 * Apache Maven 3.x
 * MongoDB 2.4.x
@@ -15,7 +15,7 @@ on how to configure their installation and use to work behind a proxy.
 For Windows users who would like to use Virtualbox and Vagrant to provision a Centos 7 VM, Vagrantfile(s) are provided in this repo's 
 docker & deployment projects for use.  Please see a brief description at the top of each respectively for additional information.
 
-### If building on a Centos 7 or better OS
+**If building on a Centos 7 or better OS**  
 * OpenJDK 1.7.x
 * Apache Maven 3.3.x
 * Docker 1.6.x
