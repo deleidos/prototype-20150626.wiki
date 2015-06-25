@@ -28,4 +28,7 @@ achieved by executing the following where you have cloned this repo:
 mvn clean install
 ``` 
 
+## DevOps
+To learn more about this prototype's DevOps, [read the DevOps wiki page](./devops), 
+
 ## Licenses
