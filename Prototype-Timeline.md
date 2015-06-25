@@ -1,4 +1,6 @@
-### Thursday, June 18th
+### Day #0: Wednesday, June 18th
+
+### Day #1: Thursday, June 18th
 
 **Authorization for Prototype**  
 Line management authorizes a product manager to assemble a team and create a prototype for submission. ([See the email granting authorization and accountability](https://github.com/deleidos/prototype-20150626/blob/master/docs/archive/authorization.txt))
@@ -6,7 +8,7 @@ Line management authorizes a product manager to assemble a team and create a pro
 **Team Notified**  
 In the afternoon, the product manager notified members of the team to finish tasks and clear their schedule (as much as possible) for meeting on Friday to kickoff the prototype.
 
-### Friday, June 19th
+### Day #2: Friday, June 19th
 
 **Assembly of Multidisciplinary and Collaborative Team**  
 A subset of the Leidos DigitalEdge Team, consisting of a product manager, technical architect, agile coach, interaction designer, front-end web developer, back-end developer and devops engineer, were assembled on Friday afternoon. 
@@ -20,24 +22,24 @@ The interaction designer proposed the following GUI mockup:
 Given this architecture and proposed GUI, the team discussed the prototype and populated tasks into VersionOne.
 ![](https://raw.githubusercontent.com/deleidos/prototype-20150626/master/docs/archive/versionone-tasks-screencapture-20150619.jpg)
 
-### Monday, June 22nd
+### Day #3: Monday, June 22nd
   
 **Ground Work**  
 The day was mostly spent performing groundwork for the prototype. The Team met mid-day to review progress and update the plan for the next 24 hours. (This was in addition to other non-prototype projects the team was juggling)  
 
-### Tuesday, June 23rd
+### Day #4: Tuesday, June 23rd
 
 **Meeting with People**  
 
 **Continuous Integration Stood-up**  
 
-### Wednesday, June 24th
+### Day #5: Wednesday, June 24th
 
 **Continuous Deployment Stood-up**  
 
-### Thursday, June 25th
+### Day #6: Thursday, June 25th
 
 **Usability Testing**  
 
-### Friday, June 26th
+### Day #7: Friday, June 26th
 
