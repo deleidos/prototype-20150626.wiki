@@ -35,3 +35,18 @@ To learn more about this prototype's DevOps, [read the DevOps wiki page](./devop
 To learn more about this prototype's infrastructure, [read the Infrastructure wiki page](./infrastructure). 
 
 ## Licenses
+Applicable open source licenses include, but not limited to, [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt
+), [BSD License](http://www.opensource.org/licenses/BSD-2-Clause
+), [CDDL 1.0](http://www.opensource.org/licenses/cddl1.php
+), [Common Public License 1.0](http://junit.sourceforge.net/cpl-v10.html
+), [Day JCR License](http://www.day.com/specs/jcr/2.0/license.html#day-jcr-license
+), [EPL 1.0](http://www.eclipse.org/legal/epl-v10.html
+), [GNU LGPL v2.1](http://www.opensource.org/licenses/LGPL-2.1
+), [GNU LGPL v2.1 + Linking Over Controlled Interface](http://www.gnu.org/licenses/gpl-faq.html#LinkingOverControlledInterface
+), [JavaMail License Agreement](http://download.oracle.com/otn-pub/java/licenses/javamail-1.4.4-oth-JPR_license_1.html
+), [JDOM License](http://www.jdom.org/docs/faq.html#a0030
+), [MIT License](http://www.opensource.org/licenses/MIT
+), OFL 1.1, [OGC License](http://www.geoapi.org/license.html
+), [Oracle Technology Network Development and Distribution](http://www.oracle.com/technetwork/licenses/distribution-license-152002.html
+), [PostgreSQL License](http://opensource.org/licenses/postgresql
+) and Public Domain. Plus, additional license for CentOS components, such as GPL v2 and GPV v3.
