@@ -29,6 +29,9 @@ mvn clean install
 ``` 
 
 ## DevOps
-To learn more about this prototype's DevOps, [read the DevOps wiki page](./devops), 
+To learn more about this prototype's DevOps, [read the DevOps wiki page](./devops). 
+
+## Infrastructure
+To learn more about this prototype's infrastructure, [read the Infrastructure wiki page](./infrastructure). 
 
 ## Licenses
