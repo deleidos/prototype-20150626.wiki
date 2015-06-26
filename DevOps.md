@@ -1,5 +1,5 @@
 ## Continuous Integration
-https://jenkins.openfda.deleidos.com/buildStatus/icon?job=prototype-20150626_master
+[Build Status](https://jenkins.openfda.deleidos.com/buildStatus/icon?job=prototype-20150626_master)
 Jenkins is an awesome piece of software that we have utilized for the continuous integration (CI) environment.  Jenkins jobs are configured to both build and test the software frequently, and also orchestrate the deployment of the Docker containers supporting the prototype to the provisioned EC2 instance. Status of the compilation/testing/packaging of the software can be viewed at the top of this section via the "Build Status" button.
 
 Typically a Jenkins master/slave CI environment is used to accommodate an evolving software code base's compilation, testing, packaging and deployment requirements, but for the purposes of simplicity and the size of the prototype, a single instance configuration of Jenkins was provisioned.
