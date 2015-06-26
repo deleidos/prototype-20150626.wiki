@@ -36,7 +36,9 @@ To learn more about this prototype's infrastructure, [read the Infrastructure wi
 
 ## Licenses
 The works committed into this repository are licensed under [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt
-). Components used in the deployed prototype are subject to their respective open source licenses, which include, but are not limited to, [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt
+).  
+
+Components used in the deployed prototype are subject to their respective open source licenses, which include, but are not limited to, [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt
 ), [BSD License](http://www.opensource.org/licenses/BSD-2-Clause
 ), [CDDL 1.0](http://www.opensource.org/licenses/cddl1.php
 ), [Common Public License 1.0](http://junit.sourceforge.net/cpl-v10.html
