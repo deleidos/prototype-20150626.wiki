@@ -33,14 +33,27 @@ The day was mostly spent performing groundwork for the prototype. The Team met m
 **Meeting with People**  
 
 **Continuous Integration Stood-up**  
+Jenkins was stoodup to poll the repository, and perform builds and unit tests.
 
 ### Day #5: Wednesday, June 24th
 
 **Continuous Deployment Stood-up**  
+Jenkins was configured to build and deploy the containerized software to the running EC2 instance using an Ansible playbook.
 
 ### Day #6: Thursday, June 25th
 
-**Usability Testing**  
+**Meeting again with the People**  
+The product manager and interaction designer met again with the "People" to show them the latest version of the prototype and get feedback for further refinements.  
+
+A slightly different layout was discussed to better utilize real estate in different responsive modes. Also, scope was narrowed for Friday to focus on making the GUI stable for rendering data, and looking to make it more interactive the following week.
 
 ### Day #7: Friday, June 26th
 
+**Code Coverage**  
+The DevOps environment was configured to calculate code coverage, and also converted to HTTPS to protect password logins.
+
+**Version 1.0 Tagged**  
+While the submission date was changed to Wednesday, the team still tagged the repository at 1:50pm to show progress to date relative to the original deadline.
+
+**Usability Testing**  
+Usability testing was conducted with the summer interns. Issues identified were entered into the issues page on GitHub for prioritization and workoff.
