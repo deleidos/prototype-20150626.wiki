@@ -1,4 +1,4 @@
-Main Webapp: http://openfda.deleidos.com/webapp 
+Main Webapp: http://openfda.deleidos.com
 
 Mongo REST API Documentation: http://openfda.deleidos.com/apidocs/swaggerui
 
