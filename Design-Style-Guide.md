@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/deleidos/prototype-20150626/master/docs/archive/ColorPalette.png)
